@@ -98,6 +98,11 @@ class CeleryConfig:
 
 CELERY_CONFIG = CeleryConfig
 
+APP_NAME = "MBZUAI BI"
+
+# Specify the App icon
+APP_ICON = "/static/assets/images/MBZUAI_Logo_EN_Blue.png"
+
 FEATURE_FLAGS = {"ALERT_REPORTS": True}
 ALERT_REPORTS_NOTIFICATION_DRY_RUN = True
 WEBDRIVER_BASEURL = "http://superset:8088/"  # When using docker compose baseurl should be http://superset_app:8088/  # noqa: E501
