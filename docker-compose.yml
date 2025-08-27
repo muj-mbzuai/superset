@@ -99,6 +99,7 @@ services:
         condition: service_completed_successfully
     volumes: *superset-volumes
     environment:
+      SUPERSET_CONFIG_PATH: "/app/docker/pythonpath_dev/superset_config.py"
       CYPRESS_CONFIG: "${CYPRESS_CONFIG:-}"
       SUPERSET_LOG_LEVEL: "${SUPERSET_LOG_LEVEL:-info}"
 
@@ -153,6 +154,7 @@ services:
     user: *superset-user
     volumes: *superset-volumes
     environment:
+      SUPERSET_CONFIG_PATH: "/app/docker/pythonpath_dev/superset_config.py"
       CYPRESS_CONFIG: "${CYPRESS_CONFIG:-}"
       SUPERSET_LOAD_EXAMPLES: "${SUPERSET_LOAD_EXAMPLES:-yes}"
       SUPERSET_LOG_LEVEL: "${SUPERSET_LOG_LEVEL:-info}"
@@ -199,6 +201,7 @@ services:
       - path: docker/.env-local # optional override
         required: false
     environment:
+      SUPERSET_CONFIG_PATH: "/app/docker/pythonpath_dev/superset_config.py"
       CELERYD_CONCURRENCY: 2
       CYPRESS_CONFIG: "${CYPRESS_CONFIG:-}"
       SUPERSET_LOG_LEVEL: "${SUPERSET_LOG_LEVEL:-info}"
@@ -234,6 +237,7 @@ services:
     healthcheck:
       disable: true
     environment:
+      SUPERSET_CONFIG_PATH: "/app/docker/pythonpath_dev/superset_config.py"
       CYPRESS_CONFIG: "${CYPRESS_CONFIG:-}"
       SUPERSET_LOG_LEVEL: "${SUPERSET_LOG_LEVEL:-info}"
 

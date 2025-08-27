@@ -103,6 +103,74 @@ APP_NAME = "MBZUAI BI"
 # Specify the App icon
 APP_ICON = "/static/assets/images/MBZUAI_Logo_EN_Blue.png"
 
+# Optional: multiple favicons
+FAVICONS = [
+    {"href": "/static/assets/images/favicon.ico"},
+]
+
+# UI Theme overrides using brand colors
+THEME_OVERRIDES = {
+    "borderRadius": 4,
+    "colors": {
+        # Primary brand color
+        "primary": {"base": "#3A348A"},  # Neural Blue
+        # Secondary brand color
+        "secondary": {"base": "#00605F"},  # Heritage Teal
+        # Greyscale base for text and UI
+        "grayscale": {"base": "#445B65"},  # Cerebral Gray
+        # Semantic colors aligned to brand accents
+        "success": {"base": "#2CD5C4"},  # Data Green
+        "warning": {"base": "#FFB81C"},  # Cognitive Yellow
+        "error": {"base": "#F77860"},    # Cultural Ember
+        "info": {"base": "#0FB8FF"},     # Quantum Cyan
+    },
+}
+
+# Chart color palettes (categorical and sequential)
+EXTRA_CATEGORICAL_COLOR_SCHEMES = [
+    {
+        "id": "mbzuai_categorical",
+        "label": "MBZUAI Categorical",
+        "isDefault": True,
+        "colors": [
+            "#3A348A",  # Neural Blue
+            "#00605F",  # Heritage Teal
+            "#0FB8FF",  # Quantum Cyan
+            "#FF8707",  # Energy Flame
+            "#785BD9",  # Innovation Orchid
+            "#FFB81C",  # Cognitive Yellow
+            "#F77860",  # Cultural Ember
+            "#2CD5C4",  # Data Green
+            "#BB1BED",  # Spectrum Purple
+            "#0081FB",  # Techno Blue
+            "#A7A9AC",  # Soft Chrome
+            "#445B65",  # Cerebral Gray
+            "#FF4681",  # Bright Nexus
+            "#DABB99",  # Dune Intellect
+        ],
+    }
+]
+
+EXTRA_SEQUENTIAL_COLOR_SCHEMES = [
+    {
+        "id": "mbzuai_sequential_neural_blue",
+        "label": "MBZUAI Sequential (Neural Blue)",
+        "isDiverging": False,
+        # light -> dark based on Neural Blue family and supportive tints
+        "colors": [
+            "#E9EBF7",
+            "#D3D6EF",
+            "#B1B7E4",
+            "#8E97D8",
+            "#6B76CB",
+            "#4D5ABD",
+            "#3948A7",
+            "#3A348A",
+            "#2A2767",
+        ],
+    }
+]
+
 FEATURE_FLAGS = {"ALERT_REPORTS": True}
 ALERT_REPORTS_NOTIFICATION_DRY_RUN = True
 WEBDRIVER_BASEURL = "http://superset:8088/"  # When using docker compose baseurl should be http://superset_app:8088/  # noqa: E501

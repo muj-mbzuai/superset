@@ -67,6 +67,9 @@ node_modules
 npm-debug.log*
 superset/static/assets/*
 !superset/static/assets/.gitkeep
+# Allow committed brand images
+!superset/static/assets/images/MBZUAI_Logo_EN_Blue.png
+!superset/static/assets/images/favicon.ico
 superset/static/uploads/*
 !superset/static/uploads/.gitkeep
 superset/static/version_info.json
